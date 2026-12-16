@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Chemistry By Satish Sir</string>
+    <string name="portal_subtitle">Boards • NEET • JEE Smart Portal</string>
+    <string name="lang_toggle_hinglish">देवनागरी Hinglish</string>
+    <string name="lang_toggle_english">Switch to English</string>
+    <string name="nav_ai_mentor">AI Mentor</string>
+    <string name="nav_organic_lab">Organic Lab</string>
+    <string name="nav_inorganic_lab">Inorganic Lab</string>
+    <string name="nav_physical_lab">Physical Lab</string>
+    <string name="cd_satish_avatar">Satish Sir chemistry mentor avatar</string>
+    <string name="cd_chem_banner">Chemistry molecular laboratory banner</string>
+    <string name="cd_theme_toggle">Toggle dark or light mode</string>
+    <string name="cd_copy_reply">Copy mentor explanation</string>
+    <string name="cd_send_message">Send question to AI Mentor</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="error_empty_input">Please enter a chemistry question, reaction, or value first.</string>
+</resources>

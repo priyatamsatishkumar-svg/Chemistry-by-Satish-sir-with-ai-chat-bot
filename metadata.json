@@ -1,0 +1,6 @@
+{
+  "name": "Chemistry By Satish Sir",
+  "description": "Class 11th & 12th Boards, NEET & JEE Chemistry portal with AI Mentor and interactive Organic, Inorganic & Physical Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
